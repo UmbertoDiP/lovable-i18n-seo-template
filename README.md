@@ -85,3 +85,10 @@ See `tests/` folder for:
 - `seo-structure.test.ts` — SEO config completeness
 - `seo-hreflang.test.ts` — Hreflang + canonical validation
 - `coverage-report.test.ts` — Final score 0-100%
+
+
+## Audit Tecnico
+- **Linguaggi:** HTML/CSS/JS o generico
+- **Framework/Librerie Principali:** Nessuno/Non rilevato
+
+*Generato automaticamente per la catalogazione dei progetti.*
